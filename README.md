@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://files.catbox.moe/j7tnb5.png"
+  <img src="https://files.catbox.moe/hoidor.png"
     </p>
 <p align="center">
-<img src="https://files.catbox.moe/lcno0d.png"
+ <img src="https://files.catbox.moe/ty3irq.png" width=400
 </p>
 <p align="center">
-<sup><sub> graphic by me; art by rubberstepstool on pinterest! </sub></sup>
+<sup><sub> graphic by doomsday-edits on tumblr! </sub></sup>
 
 
 <p align="center">
@@ -24,5 +24,5 @@
   <br/> basic dni criteria otherwise, i block freely and hesitantly! <br/>
 
 <p align="center">
-<img src="https://files.catbox.moe/ilzugq.png"
+<img src="https://files.catbox.moe/hoidor.png"
 <p/>
